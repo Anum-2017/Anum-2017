@@ -12,7 +12,7 @@
 | Nike UI | Figma hackathon web interface built with Next.js and Tailwind CSS | [View project](https://github.com/Anum-2017/nike.ui-figma-hackathon) |
 | 4_Travel_Agency_Website | WanderVista Travels — travel website built with Next.js, TypeScript and Tailwind CSS | [View project](https://github.com/Anum-2017/4_Travel_Agency_Website) |
 
-[Explore all repositories](https://github.com/Anum-2017?tab=repositories)
+[![Explore all repositories](assets/repositories-button.svg?v=1)](https://github.com/Anum-2017?tab=repositories)
 
 ![Developer pass, dated GitHub metrics and selected repository commit counts as of 26 December 2026](assets/id-dashboard.svg?v=10)
 
