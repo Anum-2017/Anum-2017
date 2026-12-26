@@ -1,5 +1,3 @@
-# Anum Kamal
-
 ![Animated introduction — Anum Kamal, Full Stack and Agentic AI Developer, Social Media Strategist and Sales Representative at Proventu AI, Karachi](assets/hero.svg?v=10)
 
 ![The girl behind the code — Full stack development, agentic AI, social media and sales. Interests: AI, content creation and continuous learning.](assets/about-life.svg?v=10)
