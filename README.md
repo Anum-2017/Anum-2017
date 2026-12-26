@@ -36,6 +36,9 @@
 <a href="https://github.com/Anum-2017?tab=repositories"><img src="assets/project-table-repositories.svg?v=2" width="880" alt="Explore all repositories"></a>
 </p>
 
+[![Explore all repositories](assets/repositories-button.svg?v=1)](https://github.com/Anum-2017?tab=repositories) 
+
+
 ![Developer pass, dated GitHub metrics and selected repository commit counts as of 26 December 2026](assets/id-dashboard.svg?v=10)
 
 ![Let’s connect — GitHub, LinkedIn and YouTube](assets/connect.svg?v=10)
