@@ -14,6 +14,19 @@
 
 [![Explore all repositories](assets/repositories-button.svg?v=1)](https://github.com/Anum-2017?tab=repositories)
 
+----
+
+![Project Table](assets/project-table-header.svg?v=1)
+
+[![Hackathon 2 — Phase 2](assets/project-table-hackathon.svg?v=1)](https://github.com/Anum-2017/Hackathon2_phase2)
+
+[![Nike UI](assets/project-table-nike.svg?v=1)](https://github.com/Anum-2017/nike.ui-figma-hackathon)
+
+[![Travel Agency Website](assets/project-table-travel.svg?v=1)](https://github.com/Anum-2017/4_Travel_Agency_Website)
+
+[![Explore all repositories](assets/repositories-button.svg?v=1)](https://github.com/Anum-2017?tab=repositories)
+
+
 ![Developer pass, dated GitHub metrics and selected repository commit counts as of 26 December 2026](assets/id-dashboard.svg?v=10)
 
 ![Let’s connect — GitHub, LinkedIn and YouTube](assets/connect.svg?v=10)
