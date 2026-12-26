@@ -18,6 +18,4 @@
 
 ![Let’s connect — GitHub, LinkedIn and YouTube](assets/connect.svg?v=10)
 
-**[GitHub](https://github.com/Anum-2017)** · **[LinkedIn](https://www.linkedin.com/in/anum-k-442b2022b/)** · **[YouTube](https://www.youtube.com/@CodeWithAnumDev)**
-
-[![GitHub](assets/github-button.svg?v=1)](https://github.com/Anum-2017) &nbsp; [![LinkedIn](assets/linkedin-button.svg?v=1)](https://www.linkedin.com/in/anum-k-442b2022b/) &nbsp; [![YouTube](assets/youtube-button.svg?v=1)](https://www.youtube.com/@CodeWithAnumDev)
+**[![GitHub](assets/github-button.svg?v=1)](https://github.com/Anum-2017) &nbsp; [![LinkedIn](assets/linkedin-button.svg?v=1)](https://www.linkedin.com/in/anum-k-442b2022b/) &nbsp; [![YouTube](assets/youtube-button.svg?v=1)](https://www.youtube.com/@CodeWithAnumDev)**
