@@ -15,13 +15,6 @@
 
 [![Explore all repositories](assets/repositories-button.svg?v=1)](https://github.com/Anum-2017?tab=repositories)
 
-<!-- ![Developer pass, dated GitHub metrics and selected repository commit counts as of 26 December 2026](assets/id-dashboard.svg?v=10)
-
-![Let’s connect — GitHub, LinkedIn and YouTube](assets/connect.svg?v=10)
-
-[![GitHub](assets/github-button.svg?v=1)](https://github.com/Anum-2017) &nbsp; [![LinkedIn](assets/linkedin-button.svg?v=1)](https://www.linkedin.com/in/anum-k-442b2022b/) &nbsp; [![YouTube](assets/youtube-button.svg?v=1)](https://www.youtube.com/@CodeWithAnumDev) -->
-
-
 ![Developer pass, dated GitHub metrics and selected repository commit counts as of 26 December 2026](assets/id-dashboard.svg?v=10)
 
 ![Let’s connect — GitHub, LinkedIn and YouTube](assets/connect.svg?v=10)
