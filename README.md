@@ -33,7 +33,7 @@
 <a href="https://github.com/Anum-2017/Hackathon2_phase2"><img src="assets/project-table-hackathon.svg?v=2" width="880" alt="Hackathon 2 Phase 2"></a><br>
 <a href="https://github.com/Anum-2017/nike.ui-figma-hackathon"><img src="assets/project-table-nike.svg?v=2" width="880" alt="Nike UI"></a><br>
 <a href="https://github.com/Anum-2017/4_Travel_Agency_Website"><img src="assets/project-table-travel.svg?v=2" width="880" alt="Travel Agency Website"></a><br>
-<a href="https://github.com/Anum-2017?tab=repositories"><img src="assets/project-table-repositories.svg?v=2" width="880" alt="Explore all repositories"></a>
+<!-- <a href="https://github.com/Anum-2017?tab=repositories"><img src="assets/project-table-repositories.svg?v=2" width="880" alt="Explore all repositories"></a> -->
 </p>
 
 [![Explore all repositories](assets/repositories-button.svg?v=1)](https://github.com/Anum-2017?tab=repositories)
