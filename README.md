@@ -6,13 +6,13 @@
 
 ![Selected projects — Hackathon 2 Phase 2, Nike UI, and 4_Travel_Agency_Website (WanderVista Travels)](assets/projects.svg?v=10)
 
-| Project | Description | Repository |
+<!-- | Project | Description | Repository |
 | :--- | :--- | :--- |
 | Hackathon 2 — Phase 2 | Todo web application with secure authentication, built with Next.js, FastAPI and PostgreSQL | [View project](https://github.com/Anum-2017/Hackathon2_phase2) |
 | Nike UI | Figma hackathon web interface built with Next.js and Tailwind CSS | [View project](https://github.com/Anum-2017/nike.ui-figma-hackathon) |
 | 4_Travel_Agency_Website | WanderVista Travels — travel website built with Next.js, TypeScript and Tailwind CSS | [View project](https://github.com/Anum-2017/4_Travel_Agency_Website) |
 
-[![Explore all repositories](assets/repositories-button.svg?v=1)](https://github.com/Anum-2017?tab=repositories)
+[![Explore all repositories](assets/repositories-button.svg?v=1)](https://github.com/Anum-2017?tab=repositories) -->
 
 ----
 
@@ -36,8 +36,7 @@
 <a href="https://github.com/Anum-2017?tab=repositories"><img src="assets/project-table-repositories.svg?v=2" width="880" alt="Explore all repositories"></a>
 </p>
 
-[![Explore all repositories](assets/repositories-button.svg?v=1)](https://github.com/Anum-2017?tab=repositories) 
-
+[![Explore all repositories](assets/repositories-button.svg?v=1)](https://github.com/Anum-2017?tab=repositories)
 
 ![Developer pass, dated GitHub metrics and selected repository commit counts as of 26 December 2026](assets/id-dashboard.svg?v=10)
 
